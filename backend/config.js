@@ -1,5 +1,5 @@
 module.exports = {
-    port: 2137,
+    port: 42069,
     username: "admin",
     password: "test"
 }

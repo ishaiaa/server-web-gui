@@ -6,8 +6,9 @@ const path = require('path');
 const fs = require('fs');
 
 
-const wss = new ws.Server({ port: 42069 }, () => {
-    console.log("SERVER STARTED");
+const port = Number(process.env.PORT) || config.port;
+const wss = new ws.Server({ port }, () => {
+    console.log(`SERVER STARTED on port ${port}`);
     updateStats();
 })
 
